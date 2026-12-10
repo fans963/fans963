@@ -28,6 +28,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories
           config_display: large
+          config_padding: 0, 36 + 12%
           config_timezone: Asia/Shanghai
           plugins_errors_fatal: yes
 
