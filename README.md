@@ -5,19 +5,19 @@
 
 <div align="center">
 
-<!-- 顶部深空蓝灰渐变波浪封面（深浅色自适应） -->
+<!-- 顶部深空蓝灰渐变波浪封面（深浅色自适应；srcset 内逗号使用 %2C 编码防止浏览器截断） -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:0F172A,100:0C4A6E&height=205&section=header&text=fans963&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:090D16%2C45:0F172A%2C100:0C4A6E&height=205&section=header&text=fans963&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC,50:E2E8F0,100:DBEAFE&height=205&section=header&text=fans963&fontSize=48&fontColor=0F172A&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC%2C50:E2E8F0%2C100:DBEAFE&height=205&section=header&text=fans963&fontSize=48&fontColor=0F172A&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
   />
   <img
     alt="fans963 header"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC,50:E2E8F0,100:DBEAFE&height=205&section=header&text=fans963&fontSize=48&fontColor=0F172A&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC%2C50:E2E8F0%2C100:DBEAFE&height=205&section=header&text=fans963&fontSize=48&fontColor=0F172A&fontAlignY=36&desc=Embedded%20Linux%20%C2%B7%20MCU%20%C2%B7%20Systems%20%C2%B7%20Robotics%20%C2%B7%20AI&descSize=15&descAlignY=57&animation=fadeIn"
   />
 </picture>
 
@@ -73,15 +73,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=c,cpp,rust,py,dart,bash,cmake,git,ubuntu,arch,docker,qt,flutter,ros,opencv,pytorch&theme=dark&perline=8"
+    srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpy%2Cdart%2Cbash%2Ccmake%2Cgit%2Cubuntu%2Carch%2Cdocker%2Cqt%2Cflutter%2Cros%2Copencv%2Cpytorch&theme=dark&perline=8"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=c,cpp,rust,py,dart,bash,cmake,git,ubuntu,arch,docker,qt,flutter,ros,opencv,pytorch&theme=light&perline=8"
+    srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpy%2Cdart%2Cbash%2Ccmake%2Cgit%2Cubuntu%2Carch%2Cdocker%2Cqt%2Cflutter%2Cros%2Copencv%2Cpytorch&theme=light&perline=8"
   />
   <img
     alt="Engineering Tech Stack"
-    src="https://skillicons.dev/icons?i=c,cpp,rust,py,dart,bash,cmake,git,ubuntu,arch,docker,qt,flutter,ros,opencv,pytorch&theme=light&perline=8"
+    src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpy%2Cdart%2Cbash%2Ccmake%2Cgit%2Cubuntu%2Carch%2Cdocker%2Cqt%2Cflutter%2Cros%2Copencv%2Cpytorch&theme=light&perline=8"
   />
 </picture>
 
@@ -96,7 +96,7 @@
 <!-- 由 .github/workflows/profile-3d.yml 每日自动生成 3D 立体贡献地形（深浅色自适应） -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
   <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="92%" />
 </picture>
 
@@ -108,7 +108,7 @@
 
 ### Telemetry & Metrics
 
-<!-- 由 .github/workflows/metrics.yml 每日自动生成，本地当前为预览占位图 -->
+<!-- 由 .github/workflows/metrics.yml 每日自动生成 -->
 <img alt="GitHub Metrics" src="./assets/metrics.svg" width="92%" />
 
 <br /><br />
@@ -117,15 +117,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0C4A6E,55:0F172A,100:090D16&height=90&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0C4A6E%2C55:0F172A%2C100:090D16&height=90&section=footer"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:E2E8F0,100:F8FAFC&height=90&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE%2C50:E2E8F0%2C100:F8FAFC&height=90&section=footer"
   />
   <img
     alt="footer"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:E2E8F0,100:F8FAFC&height=90&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE%2C50:E2E8F0%2C100:F8FAFC&height=90&section=footer"
   />
 </picture>
 
